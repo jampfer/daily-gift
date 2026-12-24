@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sample-001",
+    "url": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1800&q=85",
+    "alt": "Mountain lake at sunrise",
+    "date": "2026-12-25",
+    "quote": "The best things in life are the people we love, the places we've been, and the memories we make along the way.",
+    "attribution": "A family thought"
+  },
+  {
+    "id": "sample-002",
+    "url": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1800&q=85",
+    "alt": "Golden sunrise over a meadow",
+    "date": "2026-12-26",
+    "quote": "There is always something beautiful to notice.",
+    "attribution": ""
+  },
+  {
+    "id": "sample-003",
+    "url": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1800&q=85",
+    "alt": "Sunlight filtering through a forest",
+    "date": "2026-12-27",
+    "quote": "A little wonder can turn an ordinary day into a good one.",
+    "attribution": ""
+  }
+]
