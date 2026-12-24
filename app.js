@@ -1,6 +1,6 @@
 const CONFIG = {
   // Set this to the first date the gift should be active (YYYY-MM-DD).
-  startDate: "2026-12-24",
+  startDate: "2026-12-15",
   // Keep this value fixed once the gift is launched.
   rotationSeed: "a-little-something-for-mom-v1"
 };
