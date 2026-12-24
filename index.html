@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171713">
+  <meta name="description" content="A little something wonderful for every day.">
+  <title>A Day of Something Wonderful</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <a class="wordmark" href="./">A LITTLE SOMETHING DAILY</a>
+      <button id="todayButton" class="text-button" type="button">Today</button>
+    </header>
+
+    <section class="feature" aria-live="polite">
+      <div class="image-wrap">
+        <img id="dailyImage" alt="" src="">
+        <div class="image-shade"></div>
+        <div class="image-date">
+          <span id="dateMonth"></span>
+          <strong id="dateDay"></strong>
+          <span id="dateYear"></span>
+        </div>
+      </div>
+      <div class="words">
+        <p class="eyebrow" id="dayLabel">A MOMENT TO KEEP</p>
+        <blockquote id="dailyQuote">Your daily quote will appear here.</blockquote>
+        <p class="attribution" id="quoteAttribution"></p>
+      </div>
+    </section>
+
+    <!-- <section class="song" id="songSection" hidden>
+      <div class="song-copy">
+        <span class="eyebrow">TODAY'S SOUNDTRACK</span>
+        <strong id="songTitle"></strong>
+        <span id="songArtist" class="muted"></span>
+      </div>
+      <a id="songLink" class="listen-link" href="#" target="_blank" rel="noopener">Listen <span aria-hidden="true">↗</span></a>
+    </section> -->
+
+    <nav class="history" aria-label="Browse previous days">
+      <button id="previousDay" class="round-button" type="button" aria-label="Previous day">←</button>
+      <label for="datePicker">VISIT ANOTHER DAY</label>
+      <input id="datePicker" type="date">
+      <button id="nextDay" class="round-button" type="button" aria-label="Next day">→</button>
+    </nav>
+
+    <footer>Made with love, for every ordinary and extraordinary day.</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
